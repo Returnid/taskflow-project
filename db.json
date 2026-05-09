@@ -1,0 +1,24 @@
+{
+  "users": [
+    {
+      "username": "asdasd",
+      "password": "123123",
+      "id": "7egm_Mnx9Tw"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Learn React",
+      "description": "Study components and props",
+      "status": "In Progress"
+    },
+    {
+      "id": "2",
+      "title": "Build project",
+      "description": "Finish university assignment",
+      "status": "Pending"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
